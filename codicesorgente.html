@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pizzeria Bella Napoli</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#f8f8f8;
+    color:#333;
+}
+
+header{
+    background:linear-gradient(rgba(0,0,0,.6), rgba(0,0,0,.6)),
+    url("https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=1600&q=80");
+    background-size:cover;
+    background-position:center;
+    height:100vh;
+    color:white;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+}
+
+.hero h1{
+    font-size:4rem;
+    margin-bottom:15px;
+}
+
+.hero p{
+    font-size:1.4rem;
+    margin-bottom:25px;
+}
+
+.btn{
+    display:inline-block;
+    padding:15px 30px;
+    background:#d62828;
+    color:white;
+    text-decoration:none;
+    border-radius:8px;
+    transition:0.3s;
+}
+
+.btn:hover{
+    background:#b71c1c;
+}
+
+nav{
+    position:fixed;
+    width:100%;
+    top:0;
+    left:0;
+    background:#111;
+    padding:15px 0;
+    z-index:1000;
+}
+
+nav ul{
+    display:flex;
+    justify-content:center;
+    list-style:none;
+}
+
+nav ul li{
+    margin:0 20px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+section{
+    padding:80px 10%;
+}
+
+.section-title{
+    text-align:center;
+    margin-bottom:50px;
+    font-size:2.5rem;
+    color:#d62828;
+}
+
+.menu{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+}
+
+.card{
+    background:white;
+    border-radius:12px;
+    overflow:hidden;
+    box-shadow:0 3px 10px rgba(0,0,0,0.15);
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-5px);
+}
+
+.card img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+}
+
+.card-content{
+    padding:20px;
+}
+
+.card-content h3{
+    margin-bottom:10px;
+}
+
+.price{
+    color:#d62828;
+    font-weight:bold;
+    font-size:1.2rem;
+}
+
+.about{
+    background:white;
+    text-align:center;
+}
+
+.contact{
+    background:#222;
+    color:white;
+    text-align:center;
+}
+
+footer{
+    background:#111;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+@media(max-width:768px){
+
+.hero h1{
+    font-size:2.8rem;
+}
+
+.hero p{
+    font-size:1.1rem;
+}
+
+nav ul{
+    flex-direction:column;
+    gap:10px;
+}
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+<ul>
+<li><a href="#home">Home</a></li>
+<li><a href="#menu">Menu</a></li>
+<li><a href="#chi-siamo">Chi Siamo</a></li>
+<li><a href="#contatti">Contatti</a></li>
+</ul>
+</nav>
+
+<header id="home">
+<div class="hero">
+<h1>Pizzeria Bella Napoli</h1>
+<p>La vera pizza napoletana preparata con passione e ingredienti freschi.</p>
+<a href="#menu" class="btn">Scopri il Menu</a>
+</div>
+</header>
+
+<section id="menu">
+<h2 class="section-title">Le Nostre Specialità</h2>
+
+<div class="menu">
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1604382355076-af4b0eb60143?auto=format&fit=crop&w=800&q=80">
+<div class="card-content">
+<h3>Margherita</h3>
+<p>Pomodoro, mozzarella fiordilatte e basilico fresco.</p>
+<p class="price">€ 6,50</p>
+</div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1511689660979-10d2b1aada49?auto=format&fit=crop&w=800&q=80">
+<div class="card-content">
+<h3>Diavola</h3>
+<p>Pomodoro, mozzarella e salame piccante.</p>
+<p class="price">€ 8,00</p>
+</div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1574071318508-1cdbab80d002?auto=format&fit=crop&w=800&q=80">
+<div class="card-content">
+<h3>Quattro Formaggi</h3>
+<p>Mozzarella, gorgonzola, fontina e parmigiano.</p>
+<p class="price">€ 9,00</p>
+</div>
+</div>
+
+</div>
+</section>
+
+<section id="chi-siamo" class="about">
+<h2 class="section-title">Chi Siamo</h2>
+<p>
+Da oltre 20 anni la Pizzeria Bella Napoli porta in tavola il gusto autentico della tradizione napoletana.
+Utilizziamo ingredienti selezionati, impasti a lunga lievitazione e cottura in forno a legna per garantire
+una pizza dal sapore unico.
+</p>
+</section>
+
+<section id="contatti" class="contact">
+<h2 class="section-title">Contatti</h2>
+
+<p><strong>📍 Indirizzo:</strong> Via Roma 25, Campobasso</p>
+<br>
+<p><strong>📞 Telefono:</strong> 0874 123456</p>
+<br>
+<p><strong>📧 Email:</strong> info@bellanapoli.it</p>
+<br>
+<p><strong>🕒 Orari:</strong> Tutti i giorni 18:00 - 23:30</p>
+</section>
+
+<footer>
+<p>© 2026 Pizzeria Bella Napoli - Tutti i diritti riservati.</p>
+</footer>
+
+</body>
+</html>
